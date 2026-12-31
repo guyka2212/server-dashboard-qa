@@ -1,0 +1,26 @@
+{
+	"name": "v2-test",
+	"Version": "2.0.0",
+	"dependencies": {
+		"express": "^4.18.2"
+	},
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "node index.js"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/guyka2212/server-dashboard-qa.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs",
+	"bugs": {
+		"url": "https://github.com/guyka2212/server-dashboard-qa/issues"
+	},
+	"homepage": "https://github.com/guyka2212/server-dashboard-qa#readme"
+}

@@ -1,5 +1,5 @@
-# server-dashboard-qa - V1
-the first version need to have its terminal running with the command:
-sudo serverdash run
-
-so it will run, the next version will have a command that will make it run in the back and turn on when the server turn on.
+# server-dashboard-qa - V2
+version 2 we added so the software run in the back and turn on when the server turn on
+the next version will have:
+serverdash update
+and congif.conf to have full easy control on the software
